@@ -2,7 +2,7 @@
 
 * Substituir "livre" por número do grupo, ex: G30
 
-1. 9:30-9:45 - livre
+1. 9:30-9:45 - G01
 2. 9:45-10:00 - G07
 3. 10:00-10:15 - livre
 4. 10:15-10:30 - livre
