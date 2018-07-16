@@ -1,6 +1,6 @@
-Final
+AVE, Verão 2017-2018
 
-## 19-julho
+## 20-julho, sexta-feira
 
 * 10:00 - 10:30: [livre]
 * 10:30 - 11:00: [livre]
@@ -11,3 +11,6 @@ Final
 * 14:30 - 15:00: [livre]
 * 15:00 - 15:30: [livre] 
 * 15:30 - 16:00: [livre]
+* intervalo
+* 17:00 - 17:30: [livre]
+* 17:30 - 18:00: [livre]
