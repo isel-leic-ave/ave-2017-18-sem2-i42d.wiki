@@ -1,5 +1,7 @@
 AVE, Verão 2017-2018
 
+* Substituir [livre] por número do grupo e dos alunos que fazem discussão
+
 ## 20-julho, sexta-feira
 
 * 10:00 - 10:30: [livre]
