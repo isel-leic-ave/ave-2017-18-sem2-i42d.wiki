@@ -5,7 +5,7 @@ AVE, Verão 2017-2018
 ## 20-julho, sexta-feira
 
 * 10:00 - 10:30: Grupo 1
-* 10:30 - 11:00: [livre] 
+* 10:30 - 11:00: Grupo 2 (Gonçalo) 
 * 11:00 - 11:30: Grupo 13
 * 11:30 - 12:00: [livre]
 * intervalo
