@@ -6,7 +6,7 @@ AVE, Verão 2017-2018
 
 * 10:00 - 10:30: Grupo 1
 * 10:30 - 11:00: Grupo 2 (42225 - Gonçalo) 
-* 11:00 - 11:30: Grupo 13
+* 11:00 - 11:30: Grupo 13 (42197 - Duarte)
 * 11:30 - 12:00: [livre]
 * intervalo
 * 14:00 - 14:30: Grupo 11
