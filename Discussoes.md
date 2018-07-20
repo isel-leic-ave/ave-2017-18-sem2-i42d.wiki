@@ -15,4 +15,4 @@ AVE, Verão 2017-2018
 * 15:30 - 16:00: [livre]
 * intervalo
 * 17:00 - 17:30: Grupo 12
-* 17:30 - 18:00: Grupo 10
+* 17:30 - 18:00: Grupo 10 (39129 - Filipa)
