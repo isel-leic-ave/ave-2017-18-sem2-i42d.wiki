@@ -4,7 +4,7 @@ AVE, Verão 2017-2018
 
 ## 20-julho, sexta-feira
 
-* 10:00 - 10:30: Grupo 1
+* 10:00 - 10:30: Grupo 1 (43554 - Gonçalo)
 * 10:30 - 11:00: Grupo 2 (42225 - Gonçalo) 
 * 11:00 - 11:30: Grupo 13 (42197 - Duarte)
 * 11:30 - 12:00: [livre]
